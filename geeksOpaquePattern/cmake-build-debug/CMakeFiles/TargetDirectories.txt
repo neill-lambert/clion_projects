@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/geeksOpaquePattern/cmake-build-debug/CMakeFiles/geeksOpaquePattern.dir
+/home/neill/CLionProjects/geeksOpaquePattern/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/geeksOpaquePattern/cmake-build-debug/CMakeFiles/rebuild_cache.dir

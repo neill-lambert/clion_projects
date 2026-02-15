@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="oscgen"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;CMake Files\portsf\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="oscgen">
+				<Option output="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/oscgen.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/includes"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/libraries"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../x86_64-w64-mingw32/include"/>
+					<Add directory="/mingw/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 oscgen"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="oscgen/fast">
+				<Option output="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/oscgen.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/includes"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/libraries"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../x86_64-w64-mingw32/include"/>
+					<Add directory="/mingw/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 oscgen/fast"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="PORTSF">
+				<Option output="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/libPORTSF.a" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf"/>
+				<Option object_output="./"/>
+				<Option type="2"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/includes"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/libraries"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../x86_64-w64-mingw32/include"/>
+					<Add directory="/mingw/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 PORTSF"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="PORTSF/fast">
+				<Option output="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/libPORTSF.a" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf"/>
+				<Option object_output="./"/>
+				<Option type="2"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/includes"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/libraries"/>
+					<Add directory="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../include"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed"/>
+					<Add directory="C:/Program Files/JetBrains/CLion 2023.1.4/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/11.2.0/../../../../x86_64-w64-mingw32/include"/>
+					<Add directory="/mingw/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 PORTSF/fast"/>
+					<CompileFile command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/JETBRA~1/CLION2~2.4/bin/mingw/bin/mingw32-make.exe -f &quot;C:/Users/neill2/Dropbox/clion_projects/oscgen/cmake-build-debug/portsf/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/oscgen.c">
+			<Option target="oscgen"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf/ieee80.c">
+			<Option target="PORTSF"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf/ieee80.h">
+			<Option target="PORTSF"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf/portsf.c">
+			<Option target="PORTSF"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf/portsf.h">
+			<Option target="PORTSF"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources/breakpoints.c">
+			<Option target="oscgen"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/sources/wave.c">
+			<Option target="oscgen"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="C:/Users/neill2/Dropbox/clion_projects/oscgen/portsf/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\portsf\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

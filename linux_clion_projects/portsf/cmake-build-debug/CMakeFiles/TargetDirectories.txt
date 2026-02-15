@@ -1,0 +1,9 @@
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/CMakeFiles/edit_cache.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/CMakeFiles/portsf.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/CMakeFiles/PORTSFlib.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/CMakeFiles/TINYlib.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/libs/CMakeFiles/rebuild_cache.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/libs/CMakeFiles/edit_cache.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/sources/CMakeFiles/rebuild_cache.dir
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug/sources/CMakeFiles/edit_cache.dir

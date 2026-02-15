@@ -1,0 +1,5 @@
+# ninja log v6
+1	42	1748946966875957859	CMakeFiles/circular_buffer2.dir/main.c.o	dcd469f775dfa74b
+42	58	1748946966916958685	circular_buffer2	b0d7f629c5ebd251
+0	43	1749247650032776334	CMakeFiles/circular_buffer2.dir/main.c.o	dcd469f775dfa74b
+43	59	1749247650075776290	circular_buffer2	b0d7f629c5ebd251

@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2023.1.4\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\hellotable_native.dir/objects.a
+C:\MinGW\bin\ar.exe qc CMakeFiles\hellotable_native.dir/objects.a @CMakeFiles\hellotable_native.dir\objects1
+C:\MinGW\bin\c++.exe  -DREALTIME -g -Wl,--whole-archive CMakeFiles\hellotable_native.dir/objects.a -Wl,--no-whole-archive -o hellotable_native.exe -Wl,--out-implib,libhellotable_native.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\hellotable_native.dir\linkLibs.rsp

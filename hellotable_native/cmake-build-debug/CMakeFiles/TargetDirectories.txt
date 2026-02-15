@@ -1,0 +1,4 @@
+C:/Users/neill2/Dropbox/clion_projects/hellotable_native/cmake-build-debug/CMakeFiles/hellotable_native.dir
+C:/Users/neill2/Dropbox/clion_projects/hellotable_native/cmake-build-debug/CMakeFiles/TINY.dir
+C:/Users/neill2/Dropbox/clion_projects/hellotable_native/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/neill2/Dropbox/clion_projects/hellotable_native/cmake-build-debug/CMakeFiles/rebuild_cache.dir

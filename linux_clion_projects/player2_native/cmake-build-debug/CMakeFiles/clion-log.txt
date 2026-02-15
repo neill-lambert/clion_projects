@@ -1,0 +1,4 @@
+Cannot generate into C:\Users\neill2\Dropbox\clion_projects\player2_native\cmake-build-debug
+It is already used for project C:\Users\neill\Dropbox\clion_projects\player2_native
+
+Please either delete it manually or select another generation directory

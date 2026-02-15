@@ -1,0 +1,2 @@
+C:\MinGW\bin\ar.exe qc libPORTSF.a CMakeFiles/PORTSF.dir/portsf.c.obj CMakeFiles/PORTSF.dir/ieee80.c.obj
+C:\MinGW\bin\ranlib.exe libPORTSF.a

@@ -1,0 +1,46 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../portsf/portsf.h
+
+C:/Users/neill2/Dropbox/clion_projects/siggen2/portsf/ieee80.c
+stdio.h
+-
+stdlib.h
+-
+math.h
+-
+ieee80.h
+C:/Users/neill2/Dropbox/clion_projects/siggen2/portsf/ieee80.h
+
+C:/Users/neill2/Dropbox/clion_projects/siggen2/portsf/ieee80.h
+
+C:/Users/neill2/Dropbox/clion_projects/siggen2/portsf/portsf.c
+stdio.h
+-
+unistd.h
+-
+stdlib.h
+-
+memory.h
+-
+string.h
+-
+math.h
+-
+time.h
+-
+ieee80.h
+C:/Users/neill2/Dropbox/clion_projects/siggen2/portsf/ieee80.h
+assert.h
+-
+portsf/portsf.h
+-
+ctype.h
+-
+

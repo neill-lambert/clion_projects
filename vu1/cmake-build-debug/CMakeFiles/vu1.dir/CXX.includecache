@@ -1,0 +1,22 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/neill/Dropbox/clion_projects/vu1/jmeterdsp.h
+
+C:/Users/neill/Dropbox/clion_projects/vu1/main.cpp
+iostream
+-
+math.h
+-
+vumeterdsp.h
+C:/Users/neill/Dropbox/clion_projects/vu1/vumeterdsp.h
+
+C:/Users/neill/Dropbox/clion_projects/vu1/vumeterdsp.h
+jmeterdsp.h
+C:/Users/neill/Dropbox/clion_projects/vu1/jmeterdsp.h
+

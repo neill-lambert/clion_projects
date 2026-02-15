@@ -1,0 +1,4 @@
+C:\Users\neill\AppData\Local\JetBrains\CLion2020.3\cygwin_cmake\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=/usr/bin/gcc.exe -DCMAKE_CXX_COMPILER=/usr/bin/g++.exe -G "CodeBlocks - Unix Makefiles" /cygdrive/c/Users/neill/Dropbox/clion_projects/portsf
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/cmake-build-debug

@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/geeksSingleton/cmake-build-debug/CMakeFiles/geeksSingleton.dir
+/home/neill/CLionProjects/geeksSingleton/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/geeksSingleton/cmake-build-debug/CMakeFiles/rebuild_cache.dir

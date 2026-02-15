@@ -1,0 +1,5 @@
+i think(!!??) i built this in stm32cube ide,
+to study the makefile, to see if i could
+write one for audiostandalone (and thus if
+i could write for other cubeide examples,
+that dont have ioc files to edit.

@@ -1,0 +1,6 @@
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/CMakeFiles/siggen2.dir
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/portsf/CMakeFiles/PORTSF.dir
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/portsf/CMakeFiles/edit_cache.dir
+C:/Users/neill2/Dropbox/clion_projects/siggen2/cmake-build-debug/portsf/CMakeFiles/rebuild_cache.dir

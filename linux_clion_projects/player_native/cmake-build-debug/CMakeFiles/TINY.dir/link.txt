@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTINY.a CMakeFiles/TINY.dir/tinyAudioLib.c.o
+/usr/bin/ranlib libTINY.a

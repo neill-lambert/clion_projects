@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/cygdrive/c/Users/neill/CLionProjects/TINY1/main.cpp
+iostream
+-
+tinyAudioLib.h
+/cygdrive/c/Users/neill/CLionProjects/TINY1/tinyAudioLib.h
+portaudio.h
+/cygdrive/c/Users/neill/CLionProjects/TINY1/portaudio.h
+
+/cygdrive/c/Users/neill/CLionProjects/TINY1/portaudio.h
+
+/cygdrive/c/Users/neill/CLionProjects/TINY1/tinyAudioLib.h
+

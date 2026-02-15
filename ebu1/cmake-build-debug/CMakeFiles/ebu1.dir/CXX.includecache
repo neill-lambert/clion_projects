@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../inc/ebu_r128_proc.h
+
+C:/Users/neill/Dropbox/clion_projects/ebu1/src/ebu_r128_proc.cc
+string.h
+-
+math.h
+-
+iostream
+-
+ebu_r128_proc.h
+C:/Users/neill/Dropbox/clion_projects/ebu1/src/ebu_r128_proc.h
+

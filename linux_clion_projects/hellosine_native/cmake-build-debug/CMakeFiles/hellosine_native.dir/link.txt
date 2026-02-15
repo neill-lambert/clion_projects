@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/hellosine_native.dir/main.cpp.o -o hellosine_native 

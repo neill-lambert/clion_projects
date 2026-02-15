@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/UdemyCCourseTemplate/cmake-build-debug/CMakeFiles/UdemyCCourseTemplate.dir
+/home/neill/CLionProjects/UdemyCCourseTemplate/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/UdemyCCourseTemplate/cmake-build-debug/CMakeFiles/rebuild_cache.dir

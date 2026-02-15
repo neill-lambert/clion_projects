@@ -1,0 +1,4 @@
+# ninja log v5
+1	19	1709301122967442491	CMakeFiles/opaque_pattern.dir/opaque.c.o	8ab1475641481db5
+123	146	1709302365488518273	opaque_pattern	78c2a284560973d7
+0	122	1709302365464518328	CMakeFiles/opaque_pattern.dir/main.c.o	93baa0f4e91beae1

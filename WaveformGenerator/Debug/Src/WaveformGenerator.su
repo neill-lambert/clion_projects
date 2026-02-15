@@ -1,0 +1,14 @@
+../Src/WaveformGenerator.c:81:7:f_Interpolate_Over_Time	56	static
+../Src/WaveformGenerator.c:99:9:CreateDMAPattern	104	static
+../Src/WaveformGenerator.c:134:7:WaveformGenerator_ComputeSignal	144	static
+../Src/WaveformGenerator.c:210:7:WaveformGenerator_ComputeSignal_II	80	static
+../Src/WaveformGenerator.c:289:6:WaveformGenerator_Clear_Custom_Data	32	static
+../Src/WaveformGenerator.c:310:9:WaveformGenerator_Add_Custom_Data	48	static
+../Src/WaveformGenerator.c:341:6:WaveformGenerator_UpdateOutputs	72	static
+../Src/WaveformGenerator.c:395:22:WaveformGenerator_Get_Waveform	24	static
+../Src/WaveformGenerator.c:410:9:WaveformGenerator_Set_Waveform	64	static
+../Src/WaveformGenerator.c:451:9:SetNumDacSamples	56	static
+../Src/WaveformGenerator.c:476:10:GetNumDacSamples	4	static
+../Src/WaveformGenerator.c:489:7:WaveformCallRate	16	static
+../Src/WaveformGenerator.c:514:9:Software_Control	32	static
+../Src/WaveformGenerator.c:528:9:WaveformCallRate_Switch_Case	16	static

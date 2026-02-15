@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/sb_structure_arrays/cmake-build-debug/CMakeFiles/sb_structure_arrays.dir
+/home/neill/CLionProjects/sb_structure_arrays/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/sb_structure_arrays/cmake-build-debug/CMakeFiles/rebuild_cache.dir

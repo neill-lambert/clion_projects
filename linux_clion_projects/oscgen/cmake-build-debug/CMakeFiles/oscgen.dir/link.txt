@@ -1,0 +1,1 @@
+/usr/bin/cc -g CMakeFiles/oscgen.dir/oscgen.c.o CMakeFiles/oscgen.dir/sources/breakpoints.c.o CMakeFiles/oscgen.dir/sources/wave.c.o -o oscgen  portsf/libPORTSF.a -lm 

@@ -1,0 +1,52 @@
+"C:\Program Files\JetBrains\CLion 2023.1.4\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - MinGW Makefiles" -S C:\Users\neill2\Dropbox\clion_projects\portsf -B C:\Users\neill2\Dropbox\clion_projects\portsf\cmake-build-debug
+-- Configuring done
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+-- Generating done
+CMake Generate step failed.  Build files cannot be regenerated correctly.

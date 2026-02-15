@@ -1,0 +1,6 @@
+# ninja log v5
+0	100	1707826762257948242	CMakeFiles/object_pattern.dir/my_object.c.o	356bc681c4d1eeac
+21	38	1707831089222330142	object_pattern	efb68cc1a03e2d3d
+0	20	1707831089202330078	CMakeFiles/object_pattern.dir/main.c.o	4fd46dd682979348
+0	16	1708465703662131810	build.ninja	941ae5729655d5e5
+0	2	0	clean	aaf4764f27098fdf

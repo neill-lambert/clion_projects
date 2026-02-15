@@ -1,0 +1,4 @@
+/home/neill/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/home/neill/.local/share/JetBrains/Toolbox/apps/clion/bin/ninja/linux/x64/ninja -DCMAKE_CXX_COMPILER=/usr/bin/g++-13 -G Ninja -S /home/neill/CLionProjects/custom_types_rtn_pointer -B /home/neill/CLionProjects/custom_types_rtn_pointer/cmake-build-debug
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/neill/CLionProjects/custom_types_rtn_pointer/cmake-build-debug

@@ -1,0 +1,3 @@
+/home/neill/Documents/GitHub/udemy_embedded_c_templates/opaque_pattern/cmake-build-debug/CMakeFiles/opaque_pattern.dir
+/home/neill/Documents/GitHub/udemy_embedded_c_templates/opaque_pattern/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/Documents/GitHub/udemy_embedded_c_templates/opaque_pattern/cmake-build-debug/CMakeFiles/rebuild_cache.dir

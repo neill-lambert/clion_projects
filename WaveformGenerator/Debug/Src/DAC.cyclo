@@ -1,0 +1,6 @@
+../Src/DAC.c:54:6:DAC_Init	1
+../Src/DAC.c:87:6:DAC_Set_Output_x100	2
+../Src/DAC.c:126:10:DAC_Get_Output_For_Demand	1
+../Src/DAC.c:142:9:DAC_Init_DMA_Transfer	4
+../Src/DAC.c:254:9:inside_Timer_Boundaries	3
+../Src/DAC.c:279:7:DMA_DAC_Update_Rate_Hz	1

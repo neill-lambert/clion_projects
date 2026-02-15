@@ -1,0 +1,8 @@
+# ninja log v6
+1	4	1739891500070027830	clean	3af9599442f0b928
+0	27	1739914042555162203	CMakeFiles/sweEmbedObjectPattern.dir/myObject.c.o	d68e0f6633e31610
+27	49	1739914042582162231	sweEmbedObjectPattern	3a47eb5aacd0a5b5
+0	29	1739902667517755760	CMakeFiles/sweEmbedObjectPattern.dir/main.c.o	3cc2f10fb4668f23
+0	16	1745319501555660650	build.ninja	1de4d5a56021e585
+1	21	1739902667518755786	CMakeFiles/sweEmbedObjectPattern.dir/application.c.o	1e793a06a865b98d
+1	25	1745319562399010644	sweEmbedObjectPattern	4290557c23b11e7f

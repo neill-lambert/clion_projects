@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../head/portaudio.h
+
+../head/tinyAudioLib.h
+
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/sources/tinyAudioLib.c
+stdio.h
+-
+stdlib.h
+-
+string.h
+-
+math.h
+-
+portaudio.h
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/sources/portaudio.h
+tinyAudioLib.h
+/cygdrive/c/Users/neill/Dropbox/clion_projects/portsf/sources/tinyAudioLib.h
+string.h
+-
+

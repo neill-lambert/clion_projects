@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="AUDIO_Standalone"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="AUDIO_Standalone.elf">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/AUDIO_Standalone.elf" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DSTM32F746xx"/>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DUSE_BSP_DRIVER"/>
+					<Add option="-DUSE_STM32746G_DISCO"/>
+					<Add option="-DUSE_USB_FS"/>
+					<Add option="-DUSE_IOEXPANDER"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 AUDIO_Standalone.elf"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="AUDIO_Standalone.elf/fast">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/AUDIO_Standalone.elf" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DSTM32F746xx"/>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DUSE_BSP_DRIVER"/>
+					<Add option="-DUSE_STM32746G_DISCO"/>
+					<Add option="-DUSE_USB_FS"/>
+					<Add option="-DUSE_IOEXPANDER"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 AUDIO_Standalone.elf/fast"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="CMSIS">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/libCMSIS.a" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="2"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DSTM32F746xx"/>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DUSE_BSP_DRIVER"/>
+					<Add option="-DUSE_STM32746G_DISCO"/>
+					<Add option="-DUSE_USB_FS"/>
+					<Add option="-DUSE_IOEXPANDER"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 CMSIS"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="CMSIS/fast">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/libCMSIS.a" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="2"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DSTM32F746xx"/>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DUSE_BSP_DRIVER"/>
+					<Add option="-DUSE_STM32746G_DISCO"/>
+					<Add option="-DUSE_USB_FS"/>
+					<Add option="-DUSE_IOEXPANDER"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 CMSIS/fast"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/accelero.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/audio.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/camera.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/epd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/gyro.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/idd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/io.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/lcd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/magneto.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/ts.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/Common/tsensor.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ft5336/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ft5336/ft5336.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ft5336/ft5336.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/n25q128a/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/n25q128a/n25q128a.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ov9655/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ov9655/ov9655.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/ov9655/ov9655.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/rk043fn48h/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/rk043fn48h/rk043fn48h.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/wm8994/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/wm8994/wm8994.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/Components/wm8994/wm8994.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/Release_Notes.html">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/STM32746G-Discovery_BSP_User_Manual.chm">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_audio.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_audio.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_camera.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_camera.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_eeprom.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_eeprom.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_lcd.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_lcd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_qspi.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_qspi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_sd.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_sd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_sdram.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_sdram.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_ts.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/BSP/STM32746G-Discovery/stm32746g_discovery_ts.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f722xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f723xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f730xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f732xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f733xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f745xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f746xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f750xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f756xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f765xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f767xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f769xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f777xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f779xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/stm32f7xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Device/ST/STM32F7xx/Include/system_stm32f7xx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_armcc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_armclang.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_compiler.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_gcc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_iccarm.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/cmsis_version.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_armv8mbl.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_armv8mml.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm0.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm0plus.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm1.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm23.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm3.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm33.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm4.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_cm7.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_sc000.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/core_sc300.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/mpu_armv7.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/mpu_armv8.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/CMSIS/Include/tz_context.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/Legacy/stm32f7xx_hal_can_legacy.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32_assert_template.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_adc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_adc_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_can.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_cec.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_conf_template.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_cortex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_crc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_crc_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_cryp.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_cryp_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dac.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dac_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dcmi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dcmi_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_def.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dfsdm.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dma.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dma2d.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dma_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_dsi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_eth.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_exti.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_flash.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_flash_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_gpio.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_gpio_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_hash.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_hash_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_hcd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_i2c.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_i2c_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_i2s.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_irda.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_irda_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_iwdg.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_jpeg.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_lptim.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_ltdc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_ltdc_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_mdios.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_mmc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_nand.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_nor.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_pcd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_pcd_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_pwr.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_pwr_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_qspi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_rcc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_rcc_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_rng.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_rtc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_rtc_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_sai.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_sai_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_sd.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_sdram.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_smartcard.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_smartcard_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_smbus.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_spdifrx.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_spi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_spi_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_sram.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_tim.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_tim_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_uart.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_uart_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_usart.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_usart_ex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_hal_wwdg.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_adc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_bus.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_cortex.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_crc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_dac.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_dma.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_dma2d.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_exti.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_fmc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_gpio.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_i2c.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_iwdg.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_lptim.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_pwr.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_rcc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_rng.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_rtc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_sdmmc.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_spi.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_system.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_tim.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_usart.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_usb.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_utils.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Inc/stm32f7xx_ll_wwdg.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_can.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cec.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dfsdm.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma2d.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dsi.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_eth.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hcd.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2s.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_irda.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_iwdg.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_jpeg.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_lptim.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mdios.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mmc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_msp_template.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nand.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nor.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_qspi.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rng.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sd.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sdram.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smbus.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spdifrx.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sram.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_timebase_rtc_alarm_template.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_usart.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_wwdg.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_usb.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc/usbd_audio.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Inc/usbd_audio_if_template.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Src/usbd_audio.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Class/AUDIO/Src/usbd_audio_if_template.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_conf_template.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_desc_template.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/SW4STM32/STM32746G-DISCOVERY_USBD-FS/STM32F746NGHx_FLASH.ld">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/SW4STM32/startup_stm32f746xx.s">
+			<Option target="CMSIS"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/main.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/stm32f7xx_it.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/system_stm32f7xx.c">
+			<Option target="AUDIO_Standalone.elf"/>
+			<Option target="CMSIS"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/usbd_audio_if.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/usbd_conf.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/Src/usbd_desc.c">
+			<Option target="AUDIO_Standalone.elf"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/AUDIO_Standalone/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

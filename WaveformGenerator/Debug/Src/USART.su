@@ -1,0 +1,11 @@
+../Inc/STM32F4Headers/core_cm4.h:1688:22:__NVIC_EnableIRQ	16	static
+../Src/USART.c:74:6:USART_Init	32	static
+../Src/USART.c:120:6:DMA2_Stream7_IRQHandler	4	static
+../Src/USART.c:139:6:DMA2_Stream2_IRQHandler	4	static
+../Src/USART.c:158:6:USART1_IRQHandler	4	static
+../Src/USART.c:182:6:Rx_Via_DMA	16	static
+../Src/USART.c:248:6:Tx_Via_DMA	16	static
+../Src/USART.c:307:10:USART_Fetch_Rx	16	static
+../Src/USART.c:329:9:USART_Request_Tx	24	static
+../Src/USART.c:359:6:USART1_Clear_Rx	4	static
+../Src/USART.c:373:6:USART_Process	8	static

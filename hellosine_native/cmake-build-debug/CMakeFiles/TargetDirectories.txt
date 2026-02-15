@@ -1,0 +1,3 @@
+C:/Users/neill2/Dropbox/clion_projects/hellosine_native/cmake-build-debug/CMakeFiles/hellosine_native.dir
+C:/Users/neill2/Dropbox/clion_projects/hellosine_native/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/neill2/Dropbox/clion_projects/hellosine_native/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,6 @@
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/CMakeFiles/oscgen.dir
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/portsf/CMakeFiles/rebuild_cache.dir
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/portsf/CMakeFiles/edit_cache.dir
+/home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug/portsf/CMakeFiles/PORTSF.dir

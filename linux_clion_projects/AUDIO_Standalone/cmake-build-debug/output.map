@@ -1,0 +1,511 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/main.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/stm32f7xx_it.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/system_stm32f7xx.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_audio_if.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_conf.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_desc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_can.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cec.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dfsdm.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma2d.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dsi.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_eth.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hcd.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2s.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_irda.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_iwdg.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_jpeg.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_lptim.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mdios.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mmc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_msp_template.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nand.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nor.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_qspi.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rng.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sd.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sdram.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smbus.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spdifrx.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sram.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_timebase_rtc_alarm_template.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_usart.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_wwdg.c.obj (symbol from plugin)
+ .text          0x00000000        0x0 CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_usb.c.obj (symbol from plugin)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/main.c.obj
+LOAD C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/stm32f7xx_it.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/system_stm32f7xx.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_audio_if.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_conf.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Src/usbd_desc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_adc_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_can.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cec.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cryp_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dac_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dcmi_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dfsdm.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma2d.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dsi.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_eth.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hash_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_hcd.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2s.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_irda.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_iwdg.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_jpeg.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_lptim.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mdios.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_mmc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_msp_template.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nand.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_nor.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_qspi.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rng.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rtc_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sai_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sd.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sdram.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smartcard_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_smbus.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spdifrx.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_spi_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sram.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_timebase_rtc_alarm_template.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_usart.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_wwdg.c.obj
+LOAD CMakeFiles/AUDIO_Standalone.elf.dir/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_usb.c.obj
+LOAD libCMSIS.a
+                [!provide]                PROVIDE (__executable_start, SEGMENT_START ("text-segment", 0x8000))
+                0x00008000                . = SEGMENT_START ("text-segment", 0x8000)
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.dyn        0x00008000        0x0
+ *(.rel.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rel.data.rel.ro .rel.data.rel.ro.* .rel.gnu.linkonce.d.rel.ro.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rel.dtors)
+ *(.rel.got)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+                [!provide]                PROVIDE (__rel_iplt_start, .)
+ *(.rel.iplt)
+ .rel.iplt      0x00008000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+                [!provide]                PROVIDE (__rel_iplt_end, .)
+
+.rela.dyn       0x00008000        0x0
+ *(.rela.init)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rela.fini)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rela.ctors)
+ *(.rela.dtors)
+ *(.rela.got)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+                [!provide]                PROVIDE (__rela_iplt_start, .)
+ *(.rela.iplt)
+                [!provide]                PROVIDE (__rela_iplt_end, .)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.init
+ *(SORT(.init))
+
+.plt
+ *(.plt)
+
+.iplt           0x00008000        0x0
+ *(.iplt)
+ .iplt          0x00008000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.text           0x00008000        0x0
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *(.text.hot .text.hot.*)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x00008000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ *(.gnu.warning)
+ *(.glue_7t)
+ .glue_7t       0x00008000        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x00008000        0x0 linker stubs
+ *(.vfp11_veneer)
+ .vfp11_veneer  0x00008000        0x0 linker stubs
+ *(.v4_bx)
+ .v4_bx         0x00008000        0x0 linker stubs
+
+.fini
+ *(SORT(.fini))
+                [!provide]                PROVIDE (__etext, .)
+                [!provide]                PROVIDE (_etext, .)
+                [!provide]                PROVIDE (etext, .)
+
+.rodata
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+
+.rodata1
+ *(.rodata1)
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                [!provide]                PROVIDE (__exidx_start, .)
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                [!provide]                PROVIDE (__exidx_end, .)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+ *(.eh_frame_entry .eh_frame_entry.*)
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges .exception_ranges*)
+                0x00018000                . = (ALIGN (CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 0x1)))
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.exception_ranges
+ *(.exception_ranges .exception_ranges*)
+
+.tdata
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+
+.tbss
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+
+.preinit_array  0x00018000        0x0
+                [!provide]                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array)
+                [!provide]                PROVIDE (__preinit_array_end, .)
+
+.init_array     0x00018000        0x0
+                [!provide]                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*) SORT(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                PROVIDE (__init_array_end, .)
+
+.fini_array     0x00018000        0x0
+                [!provide]                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*) SORT(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                PROVIDE (__fini_array_end, .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+
+.jcr
+ *(.jcr)
+
+.data.rel.ro
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+
+.dynamic
+ *(.dynamic)
+
+.got            0x00018000        0x0
+ *(.got.plt)
+ *(.igot.plt)
+ .igot.plt      0x00018000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ *(.got)
+ *(.igot)
+
+.data           0x00018000        0x0
+                0x00018000                __data_start = .
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x00018000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.data1
+ *(.data1)
+                0x00018000                _edata = .
+                [!provide]                PROVIDE (edata, .)
+                0x00018000                . = .
+                0x00018000                __bss_start = .
+                0x00018000                __bss_start__ = .
+
+.bss            0x00018000        0x8
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00018000        0x0 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ .bss.tmpreg.8811
+                0x00018000        0x4 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ .bss.uwTick    0x00018004        0x4 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ *(COMMON)
+                0x00018008                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x00018008                _bss_end__ = .
+                0x00018008                __bss_end__ = .
+                0x00018008                . = ALIGN (0x4)
+                0x00018008                . = SEGMENT_START ("ldata-segment", .)
+                0x00018008                . = ALIGN (0x4)
+                0x00018008                __end__ = .
+                0x00018008                _end = .
+                [!provide]                PROVIDE (end, .)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x7f
+ *(.comment)
+ .comment       0x00000000       0x7f C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+                                 0x80 (size before relaxing)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0x18
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x18 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0x3f9
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x3f9 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.debug_abbrev   0x00000000       0xfb
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0xfb C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.debug_line     0x00000000      0x1e7
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x1e7 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x4a1
+ *(.debug_str)
+ .debug_str     0x00000000      0x4a1 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+                                0x4b4 (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_addr
+ *(.debug_addr)
+
+.stack          0x00080000        0x0
+                0x00080000                _stack = .
+ *(.stack)
+
+.ARM.attributes
+                0x00000000       0x33
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x33 C:\Users\neill\AppData\Local\Temp\ccbKwRBJ.ltrans0.ltrans.o
+ *(.gnu.attributes)
+
+.note.gnu.arm.ident
+ *(.note.gnu.arm.ident)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(AUDIO_Standalone.elf elf32-littlearm)

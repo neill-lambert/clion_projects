@@ -1,0 +1,10 @@
+# ninja log v6
+0	86	1759521648883514394	CMakeFiles/custom_types_rtn_pointer.dir/main3.c.o	f1e22e8f2565c347
+0	38	1759521683899393833	build.ninja	c19194227bee6227
+0	21	1759495579267664466	CMakeFiles/custom_types_rtn_pointer.dir/main.c.o	ac3b221b7e35c8c2
+86	107	1759521648969514099	custom_types_rtn_pointer	6696689bf0ee0e49
+0	21	1759521683899393833	build.ninja	c19194227bee6227
+1	19	1759521683907393806	CMakeFiles/custom_types_rtn_pointer.dir/main.c.o	97619c717e80031
+20	36	1759521683926393740	custom_types_rtn_pointer	3b88ee79a898d7fe
+0	24	1759521721948261909	CMakeFiles/custom_types_rtn_pointer.dir/main.c.o	97619c717e80031
+24	41	1759521721972261826	custom_types_rtn_pointer	3b88ee79a898d7fe

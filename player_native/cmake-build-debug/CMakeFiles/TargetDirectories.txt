@@ -1,0 +1,5 @@
+/home/neillsyard/Dropbox/clion_projects/player_native/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/home/neillsyard/Dropbox/clion_projects/player_native/cmake-build-debug/CMakeFiles/player_native.dir
+/home/neillsyard/Dropbox/clion_projects/player_native/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neillsyard/Dropbox/clion_projects/player_native/cmake-build-debug/CMakeFiles/TINY.dir
+/home/neillsyard/Dropbox/clion_projects/player_native/cmake-build-debug/CMakeFiles/PORTSF.dir

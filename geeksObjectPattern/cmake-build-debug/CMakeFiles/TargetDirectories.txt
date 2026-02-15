@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/geeksObjectPattern/cmake-build-debug/CMakeFiles/geeksObjectPattern.dir
+/home/neill/CLionProjects/geeksObjectPattern/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/geeksObjectPattern/cmake-build-debug/CMakeFiles/rebuild_cache.dir

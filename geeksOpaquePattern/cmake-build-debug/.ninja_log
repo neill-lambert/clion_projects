@@ -1,0 +1,11 @@
+# ninja log v6
+1	18	1739904461728563591	build.ninja	144c2deb16dd63f5
+1	22	1739904406175332146	CMakeFiles/geeksOpaquePattern.dir/temp.c.o	84bbb782aa428638
+1	19	1739904464584531700	CMakeFiles/geeksOpaquePattern.dir/main.c.o	a18cdca15a548a2e
+19	37	1739904464602531500	geeksOpaquePattern	8b4b85f19a3f6883
+0	22	1739904518311051649	CMakeFiles/geeksOpaquePattern.dir/main.c.o	a18cdca15a548a2e
+22	43	1739904518332051503	geeksOpaquePattern	8b4b85f19a3f6883
+0	21	1739905998795522456	CMakeFiles/geeksOpaquePattern.dir/main.c.o	a18cdca15a548a2e
+21	37	1739905998816522619	geeksOpaquePattern	8b4b85f19a3f6883
+2	115	1739912407499558093	CMakeFiles/geeksOpaquePattern.dir/main.c.o	a18cdca15a548a2e
+115	145	1739912407612543489	geeksOpaquePattern	8b4b85f19a3f6883

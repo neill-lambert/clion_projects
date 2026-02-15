@@ -1,0 +1,4 @@
+/home/neillsyard/.local/share/JetBrains/Toolbox/apps/CLion/ch-0/213.6461.75/bin/cmake/linux/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/neillsyard/Dropbox/clion_projects/linux_clion_projects/oscgen/cmake-build-debug

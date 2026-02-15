@@ -1,0 +1,1 @@
+/usr/bin/g++.exe -g  -Wl,--enable-auto-import CMakeFiles/TINY1.dir/main.cpp.o  -o TINY1.exe -Wl,--out-implib,libTINY1.dll.a -Wl,--major-image-version,0,--minor-image-version,0   -LC:/Users/neill/Documents/portaudio/build/msvc/x64/Debug  C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug/portaudio.dll libTINY.a 

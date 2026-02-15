@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="bsp1"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="bsp1.out">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/bsp1.out" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DSTM32F746xx"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Inc/Legacy"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 bsp1.out"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="bsp1.out/fast">
+				<Option output="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/bsp1.out" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DUSE_HAL_DRIVER"/>
+					<Add option="-DSTM32F746xx"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Inc"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Inc/Legacy"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/CMSIS/Device/ST/STM32F7xx/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/CMSIS/Include"/>
+					<Add directory="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/arm-none-eabi"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include/c++/6.3.1/backward"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/include-fixed"/>
+					<Add directory="c:\program files (x86)\gnu tools arm embedded\6 2017-q2-update\bin\../lib/gcc/arm-none-eabi/6.3.1/../../../../arm-none-eabi/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 bsp1.out/fast"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/PROGRA~1/MINGW-~1/X86_64~1.0-P/mingw64/bin/mingw32-make.exe -f &quot;C:/Users/neill/Dropbox/clion_projects/bsp1/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Inc/main.h">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Inc/stm32f7xx_hal_conf.h">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Inc/stm32f7xx_it.h">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/application.cpp">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/application.hpp">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/main.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/stm32f7xx_hal_msp.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/stm32f7xx_it.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Core/Src/system_stm32f7xx.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/startup_stm32f746xx.s">
+			<Option target="bsp1.out"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="C:/Users/neill/Dropbox/clion_projects/bsp1/arm-none-eabi-gcc.cmake">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

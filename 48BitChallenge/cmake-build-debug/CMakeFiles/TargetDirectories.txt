@@ -1,0 +1,3 @@
+/home/neill/CLionProjects/48BitChallenge/cmake-build-debug/CMakeFiles/48BitChallenge.dir
+/home/neill/CLionProjects/48BitChallenge/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/neill/CLionProjects/48BitChallenge/cmake-build-debug/CMakeFiles/rebuild_cache.dir

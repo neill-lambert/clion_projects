@@ -1,0 +1,64 @@
+/home/neillsyard/.local/share/JetBrains/Toolbox/apps/CLion/ch-0/213.6461.75/bin/cmake/linux/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /home/neillsyard/Dropbox/clion_projects/helloring1
+-- The C compiler identification is GNU 9.3.0
+-- The CXX compiler identification is GNU 9.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "/home/neillsyard/Dropbox/clion_projects/helloring1/C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "/home/neillsyard/Dropbox/clion_projects/helloring1/C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+CMake Error in CMakeLists.txt:
+  Imported target "PORTAUDIO" includes non-existent path
+
+    "/home/neillsyard/Dropbox/clion_projects/helloring1/C:/Users/neill/Documents/portaudio/build/msvc/x64/Debug"
+
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+
+  * The path was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and references files it does not
+  provide.
+
+
+
+-- Generating done
+CMake Generate step failed.  Build files cannot be regenerated correctly.

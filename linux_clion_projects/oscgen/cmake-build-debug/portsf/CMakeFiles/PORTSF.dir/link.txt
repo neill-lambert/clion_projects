@@ -1,0 +1,2 @@
+/usr/bin/ar qc libPORTSF.a CMakeFiles/PORTSF.dir/portsf.c.o CMakeFiles/PORTSF.dir/ieee80.c.o
+/usr/bin/ranlib libPORTSF.a
